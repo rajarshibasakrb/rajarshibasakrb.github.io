@@ -53,24 +53,35 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 {% endcomment %}
 
 <style>
-  /* Section-style header above social links */
+  /* Ensure the social container aligns to the left */
+  .social {
+    text-align: left !important;
+  }
+
+  /* Flush-left header matching h2/h3 styling */
   .social::before {
-    content: "Links & Profiles";
+    content: "Connect & Profiles";
     display: block;
-    font-size: 1.4rem;
+    text-align: left !important;
+    font-size: 1.5rem;
     font-weight: 700;
     margin-top: 2rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.8rem;
+    margin-left: 0 !important;
+    padding-left: 0 !important;
     letter-spacing: -0.02em;
     color: var(--global-text-color);
   }
-    
-  /* 1. Micro-sized Social Icons */
+
+  /* Keep the icons left-aligned */
   .social .contact-icons {
     font-size: 1.35rem !important;
-    display: flex;
+    display: flex !important;
+    justify-content: flex-start !important;
     gap: 0.75rem;
     align-items: center;
+    padding-left: 0 !important;
+    margin-left: 0 !important;
   }
   .social .contact-icons a:hover {
     transform: translateY(-2px);
