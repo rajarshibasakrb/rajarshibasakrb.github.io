@@ -53,6 +53,15 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 {% endcomment %}
 
 <style>
+  /* Set body font to Verdana */
+  body, 
+  .post-header, 
+  .post-title, 
+  .post-description, 
+  .post-content, 
+  article {
+    font-family: Verdana, Geneva, Tahoma, sans-serif !important;
+  }
   /* Ensure the social container aligns to the left */
   .social {
     text-align: left !important;
