@@ -32,7 +32,7 @@ announcements:
 latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 1 # leave blank to include all the blog posts
+  limit: 5 # leave blank to include all the blog posts
 ---
 
 I am a 3rd year Computer Science PhD student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a> where I am advised by <a href="https://donengel.com/">Don Engel</a> in the Engel-Lab research group.
