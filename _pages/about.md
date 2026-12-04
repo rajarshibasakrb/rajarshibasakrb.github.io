@@ -3,12 +3,12 @@ layout: about
 title: about
 permalink: /
 subtitle: > 
-CS PhD Student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a><br>
-<span style="font-size: 0.95rem; opacity: 0.85;">
-    Office: ITE Building, Room 201B (General)<br>
-            ITE Building, Room 340 (Office Hours)<br>
-    Email: <a href="mailto:rbasak1@umbc.edu">rbasak1@umbc.edu</a>
-  </span>
+    CS PhD Student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a><br>
+    <span style="font-size: 0.95rem; opacity: 0.85;">
+        Office: ITE Building, Room 201B (General)<br>
+                ITE Building, Room 340 (Office Hours)<br>
+        Email: <a href="mailto:rbasak1@umbc.edu">rbasak1@umbc.edu</a>
+      </span>
 
 profile:
   align: right
