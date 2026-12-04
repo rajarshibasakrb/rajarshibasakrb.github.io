@@ -31,7 +31,7 @@ latest_posts:
 
 I am a 3rd year Computer Science PhD student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a> where I am advised by <a href="https://donengel.com/">Don Engel</a> in the Engel-Lab research group.
 
-My research interests include **[synthetic/simulated data generation and differential privacy], **[sim-to-real], and exploring how **[noise injection] affects model training and inference in computer vision and signal processing, with a special emphasis on **[AI4Physics] and **[AI4Science].
+My research interests include **[synthetic/simulated data generation and differential privacy]**, **[sim-to-real]**, and exploring how **[noise injection]** affects model training and inference in computer vision and signal processing, with a special emphasis on **[AI4Physics]** and **[AI4Science]**.
 
 Before starting my PhD, I received my B.Sc. and M.Sc. in Physics from <a href="https://presiuniv.ac.in/web/">Presidency College</a> and <a href="https://www.iitm.ac.in/">Indian Institute of Technology Madras (IIT Madras)</a> respectively, and then my MS in Computer Science from <a href="https://www.colorado.edu/">University of Colorado Boulder (CU-Boulder)</a>.
 
@@ -41,4 +41,6 @@ Before starting my PhD, I received my B.Sc. and M.Sc. in Physics from <a href="h
 * **M.Sc. in Physics**, <a href="https://www.iitm.ac.in/">Indian Institute of Technology Madras (IIT Madras)</a> *(2010 - 2012)*
 * **B.Sc. in Physics**, <a href="https://presiuniv.ac.in/web/">Presidency College</a> *(2007 - 2010)*
 
+{% comment %}
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+{% endcomment %}
