@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Joined the CSEE Department at UMBC
+title: Presented poster at CRESST-II NASA GSFC Poster presentation event
 date: 2025-08-07 09:00:00-0400
 inline: false
 ---
