@@ -18,8 +18,8 @@ This page displays a collection of courses with detailed schedules, materials, a
 
 | Role | University | Course | Course Name | Session | Instructor | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Teaching Assistant | UMBC | **CS 441.02** | Design and Analysis of Algorithms | Fall 2026 | Prof. Don Engel | Grading, exam proctoring, office hours |
-| Teaching Assistant | UMBC | **CS 611** | Advanced Computer Architecture | Fall 2026 | Prof. Dhananjay Phatak | Grading, exam proctoring, office hours |
+| Teaching Assistant | UMBC | **CS 441.02** | Design and Analysis of Algorithms | Fall 2026 (current) | Prof. Don Engel | Grading, exam proctoring, office hours |
+| Teaching Assistant | UMBC | **CS 611** | Advanced Computer Architecture | Fall 2026 (current) | Prof. Dhananjay Phatak | Grading, exam proctoring, office hours |
 | Teaching Assistant | UMBC | **CS 471** | Introduction to Artificial Intelligence | Fall 2025 | Prof. Khaled Solaiman | Grading, exam proctoring, office hours |
 | Teaching Assistant | UMBC | **CS 202** | Introduction to C++ | Spring 2025 | Prof. Jeremy Dixon | Lab sections, grading, exam proctoring, exam reviews, office hours|
 | Teaching Assistant | UMBC | **CS 202** | Introduction to C++ | Fall 2024 | Prof. Jeremy Dixon | Lab sections, grading, exam proctoring, exam reviews, office hours|
