@@ -4,6 +4,7 @@ title: about
 permalink: /
 subtitle: > 
     CS PhD Student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a><br>
+    <br>
     <span style="font-size: 0.95rem; opacity: 0.85;">
         Office: ITE Building, Room 201B (General)<br>
                 ITE Building, Room 340 (Office Hours)<br>
@@ -52,6 +53,18 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 {% endcomment %}
 
 <style>
+  /* Section-style header above social links */
+  .social::before {
+    content: "Links & Profiles";
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    letter-spacing: -0.02em;
+    color: var(--global-text-color);
+  }
+    
   /* 1. Micro-sized Social Icons */
   .social .contact-icons {
     font-size: 1.35rem !important;
