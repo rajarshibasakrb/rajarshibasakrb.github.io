@@ -44,3 +44,18 @@ Before starting my PhD, I received my B.Sc. and M.Sc. in Physics from <a href="h
 {% comment %}
 Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
 {% endcomment %}
+
+<style>
+  .social .contact-icons {
+    font-size: 1.35rem !important;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+  }
+  .social .contact-icons a:hover {
+    transform: translateY(-2px);
+  }
+  .social .contact-note {
+    font-size: 0.85rem !important;
+  }
+</style>
