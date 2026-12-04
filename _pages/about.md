@@ -52,6 +52,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
 {% endcomment %}
 
 <style>
+  /* 1. Micro-sized Social Icons */
   .social .contact-icons {
     font-size: 1.35rem !important;
     display: flex;
@@ -64,30 +65,41 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
   .social .contact-note {
     font-size: 0.85rem !important;
   }
-</style>
 
-<style>
-  /* Align profile photo to the very top */
-  .profile {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
+  /* 2. Fix parent overflow so sticky positioning works */
+  .post,
+  .post-content,
+  article {
+    overflow: visible !important;
   }
 
-  .profile .more-info {
-    margin-top: 0.5rem;
-  }
-
-  /* Remove top spacing inside the profile column wrapper */
-  .post-content .profile {
-    float: right;
-    margin-top: -1.5rem !important; /* Adjust this value if you need it pulled higher */
-  }
-
-  @media (max-width: 576px) {
-    /* Reset on mobile screens so it stays nicely centered */
+  /* 3. Pull photo up to align with your name & stick it during scroll */
+  @media (min-width: 577px) {
     .post-content .profile {
-      float: none;
-      margin-top: 0 !important;
+      position: -webkit-sticky !important; /* Safari */
+      position: sticky !important;         /* Sticks during scroll */
+      top: 4.5rem !important;              /* Locks right below the navbar */
+      margin-top: -7.5rem !important;     /* Pulls it up level with your title/subtitle */
+      margin-bottom: 1.5rem !important;
+      float: right !important;
+      z-index: 10;
+    }
+
+    /* Keeps the address text under the photo neat */
+    .profile .more-info {
+      font-size: 0.82rem;
+      line-height: 1.35;
+      margin-top: 0.5rem;
+    }
+  }
+
+  /* 4. Clean stacking on mobile */
+  @media (max-width: 576px) {
+    .post-content .profile {
+      position: static !important;
+      float: none !important;
+      margin: 1rem auto !important;
+      text-align: center;
     }
   }
 </style>
