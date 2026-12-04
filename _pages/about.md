@@ -65,3 +65,29 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     font-size: 0.85rem !important;
   }
 </style>
+
+<style>
+  /* Align profile photo to the very top */
+  .profile {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .profile .more-info {
+    margin-top: 0.5rem;
+  }
+
+  /* Remove top spacing inside the profile column wrapper */
+  .post-content .profile {
+    float: right;
+    margin-top: -1.5rem !important; /* Adjust this value if you need it pulled higher */
+  }
+
+  @media (max-width: 576px) {
+    /* Reset on mobile screens so it stays nicely centered */
+    .post-content .profile {
+      float: none;
+      margin-top: 0 !important;
+    }
+  }
+</style>
