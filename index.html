@@ -19,26 +19,26 @@
     font-size: 0.85rem !important;
   }
 
-  /* 2. Fix parent overflow so sticky positioning works */
-  .post,
-  .post-content,
-  article {
-    overflow: visible !important;
-  }
-
-  /* 3. Pull photo up to align with your name & stick it during scroll */
+  /* 2. Pull photo up level with your name & stick on scroll (Desktop / Tablet) */
   @media (min-width: 577px) {
-    .post-content .profile {
+    /* Allow sticky positioning by ensuring parent containers don't clip */
+    .post,
+    article {
+      overflow: visible !important;
+    }
+
+    /* Target the profile wrapper directly */
+    .profile {
       position: -webkit-sticky !important; /* Safari */
-      position: sticky !important;         /* Sticks during scroll */
-      top: 4.5rem !important;              /* Locks right below the navbar */
-      margin-top: -7.5rem !important;     /* Pulls it up level with your title/subtitle */
+      position: sticky !important;         /* Dynamic sticky on scroll */
+      top: 5rem !important;                /* Distance from navbar when scrolling */
+      margin-top: -12.5rem !important;     /* Pulls image up past the 4-line subtitle */
       margin-bottom: 1.5rem !important;
       float: right !important;
       z-index: 10;
     }
 
-    /* Keeps the address text under the photo neat */
+    /* Style the office/dept text below the photo */
     .profile .more-info {
       font-size: 0.82rem;
       line-height: 1.35;
@@ -46,9 +46,9 @@
     }
   }
 
-  /* 4. Clean stacking on mobile */
+  /* 3. Mobile screen display: unstick and reset margin so it doesn't overlap text */
   @media (max-width: 576px) {
-    .post-content .profile {
+    .profile {
       position: static !important;
       float: none !important;
       margin: 1rem auto !important;
