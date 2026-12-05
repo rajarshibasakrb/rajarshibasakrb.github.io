@@ -4,7 +4,7 @@ permalink: /teaching/
 title: Teaching
 description: I served as a graduate teaching assistant for these classes/courses.
 nav: true
-nav_order: 6
+nav_order: 3
 calendar: false
 ---
 
