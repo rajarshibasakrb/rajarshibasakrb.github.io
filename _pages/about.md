@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: >
   CS PhD Student at <a href="https://umbc.edu/">University of Maryland Baltimore County</a><br>
