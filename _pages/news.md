@@ -1,10 +1,10 @@
 ---
 layout: page
-title: news
+title: News
 permalink: /news/
-description: A list of all professional activities/involvements/achievemtns.
+description: A list of all professional activities/involvements/achievements.
 nav: true
-nav_order: 3
+nav_order: 2
 ---
 
 {% include news.liquid %}
