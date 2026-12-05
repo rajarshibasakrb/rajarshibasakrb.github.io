@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Served as a panlist for IEEE YP Charlotte Webinar on "Writing Effective Research Papers for IEEE"
+title: Served as a panelist for IEEE YP Charlotte Webinar on "Writing Effective Research Papers for IEEE"
 date: 2026-01-24 09:00:00-0400
 inline: false
 ---
