@@ -66,6 +66,7 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
   article {
     font-family: Verdana, Geneva, Tahoma, sans-serif !important;
   }
+
   /* Ensure the social container aligns to the left */
   .social {
     text-align: left !important;
@@ -103,38 +104,59 @@ Link to your social media connections, too. This theme is set up to use [Font Aw
     font-size: 0.85rem !important;
   }
 
-  /* 2. Pull photo up level with your name & stick on scroll (Desktop / Tablet) */
+  /* 2. Reserve a dedicated right lane & stick photo on scroll (Desktop / Tablet) */
   @media (min-width: 577px) {
-    /* Allow sticky positioning by ensuring parent containers don't clip */
-    .post,
-    article {
+    /* Define right-lane dimensions in one place */
+    .post {
+      --profile-width: 30%;
+      --profile-gap: 2.25rem;
+      --profile-lane: calc(var(--profile-width) + var(--profile-gap));
       overflow: visible !important;
     }
 
+    /* Allow sticky positioning by ensuring parent containers don't clip */
+    .post article {
+      overflow: visible !important;
+    }
+
+    /* Keep header, bio, education, news/announcements, and social strictly in the left lane */
+    .post .post-header,
+    .post article > :not(.profile) {
+      width: calc(100% - var(--profile-lane)) !important;
+      max-width: calc(100% - var(--profile-lane)) !important;
+      margin-left: 0 !important;
+      margin-right: auto !important;
+      box-sizing: border-box !important;
+    }
+
     /* Target the profile wrapper directly */
-    .profile {
+    .post .profile {
       position: -webkit-sticky !important; /* Safari */
       position: sticky !important;         /* Dynamic sticky on scroll */
       top: 5rem !important;                /* Distance from navbar when scrolling */
+      width: var(--profile-width) !important;
       margin-top: -12.5rem !important;     /* Pulls image up past the 4-line subtitle */
       margin-bottom: 1.5rem !important;
+      margin-left: 0 !important;
+      margin-right: 0 !important;
       float: right !important;
       z-index: 10;
     }
 
     /* Style the office/dept text below the photo */
-    .profile .more-info {
+    .post .profile .more-info {
       font-size: 0.82rem;
       line-height: 1.35;
       margin-top: 0.5rem;
     }
   }
 
-  /* 3. Mobile screen display: unstick and reset margin so it doesn't overlap text */
+  /* 3. Mobile screen display: unstick and reset to full width */
   @media (max-width: 576px) {
-    .profile {
+    .post .profile {
       position: static !important;
       float: none !important;
+      width: 100% !important;
       margin: 1rem auto !important;
       text-align: center;
     }
