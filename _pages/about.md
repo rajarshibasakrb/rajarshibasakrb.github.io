@@ -46,6 +46,8 @@ in computer vision and signal processing, with emphasis on **AI4Physics** and **
 
 Before starting my PhD, in reverse chronological order, I received my MS in Computer Science from <a href="https://www.colorado.edu/">University of Colorado Boulder (CU-Boulder)</a>, my M.Sc. in Physics from <a href="https://www.iitm.ac.in/">Indian Institute of Technology Madras (IIT Madras)</a>, and my B.Sc. in Physics from <a href="https://presiuniv.ac.in/web/">Presidency College</a>.
 
+Outside of research and science, I enjoy doing photography (mostly street and nature photography, and a bit of wildlife and portrait photography) and indulging in music (singing and playing the acoustic guitar, and listening to various genres of music). Being and embracing the outdoors (hiking, going on trails, exploring cities/downtowns by foot or just taking short quiet walks in the neighborhood) is something I can't live without - which is why I prefer bright sunny weather compared to damp, overcast and/or rainy weather and climates. I also practice meditation and more recently started writing (articles on general topics). 
+
 ### Education (most recent first)
 * **Ph.D. in Computer Science**, <a href="https://umbc.edu/">University of Maryland Baltimore County (UMBC)</a> *(2024 - Present)*
 * **MS in Computer Science**, <a href="https://www.colorado.edu/">University of Colorado Boulder (CU-Boulder)</a> *(2016 - 2018)*
